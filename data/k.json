@@ -1,0 +1,304 @@
+{
+ "keen": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishtiyoqmand",
+    "ex": []
+   }
+  ]
+ },
+ "keep": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "saqlamoq",
+    "ex": []
+   }
+  ]
+ },
+ "key-noun-adjective": {
+  "ipa": "",
+  "pos": "noun, adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kalit; asosiy",
+    "ex": []
+   }
+  ]
+ },
+ "key-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "(ma’lumotni) terib kiritmoq",
+    "ex": []
+   }
+  ]
+ },
+ "keyboard": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "klaviatura",
+    "ex": []
+   }
+  ]
+ },
+ "kick": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tepmoq; tepki",
+    "ex": []
+   }
+  ]
+ },
+ "kid": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bola",
+    "ex": []
+   }
+  ]
+ },
+ "kidnap": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "odam o‘g‘irlamoq",
+    "ex": []
+   }
+  ]
+ },
+ "kidney": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "buyrak",
+    "ex": []
+   }
+  ]
+ },
+ "kill": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘ldirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "killing": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qotillik",
+    "ex": []
+   }
+  ]
+ },
+ "kilometre": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kilometr",
+    "ex": []
+   }
+  ]
+ },
+ "kind-type": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tur; xil",
+    "ex": [],
+    "hint": "type"
+   }
+  ]
+ },
+ "kind-caring": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mehribon",
+    "ex": [],
+    "hint": "caring"
+   }
+  ]
+ },
+ "king": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qirol",
+    "ex": []
+   }
+  ]
+ },
+ "kingdom": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qirollik; shohlik",
+    "ex": []
+   }
+  ]
+ },
+ "kiss": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘pmoq; o‘pish",
+    "ex": []
+   }
+  ]
+ },
+ "kit": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "to‘plam; jihoz",
+    "ex": []
+   }
+  ]
+ },
+ "kitchen": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oshxona",
+    "ex": []
+   }
+  ]
+ },
+ "knee": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tizza",
+    "ex": []
+   }
+  ]
+ },
+ "knife": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "pichoq",
+    "ex": []
+   }
+  ]
+ },
+ "knock-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taqillatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "knock-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taqillatish",
+    "ex": []
+   }
+  ]
+ },
+ "know": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "knowledge": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bilim",
+    "ex": []
+   }
+  ]
+ }
+}

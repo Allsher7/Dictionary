@@ -1,0 +1,2862 @@
+{
+ "i": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "men",
+    "ex": []
+   }
+  ]
+ },
+ "ice": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "muz",
+    "ex": []
+   }
+  ]
+ },
+ "ice-cream": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "muzqaymoq",
+    "ex": []
+   }
+  ]
+ },
+ "icon": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "belgi; ikona; piktogramma",
+    "ex": []
+   }
+  ]
+ },
+ "idea": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘oya; fikr",
+    "ex": []
+   }
+  ]
+ },
+ "ideal-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ideal; mukammal",
+    "ex": []
+   }
+  ]
+ },
+ "ideal-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ideal; orzu",
+    "ex": []
+   }
+  ]
+ },
+ "identical": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bir xil; aynan o‘xshash",
+    "ex": []
+   }
+  ]
+ },
+ "identification": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "shaxsni aniqlash; identifikatsiya",
+    "ex": []
+   }
+  ]
+ },
+ "identify": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aniqlamoq",
+    "ex": []
+   }
+  ]
+ },
+ "identity": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "shaxsiyat; kimlik",
+    "ex": []
+   }
+  ]
+ },
+ "ideology": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mafkura; mafkuraviy qarashlar",
+    "ex": []
+   }
+  ]
+ },
+ "if": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "agar",
+    "ex": []
+   }
+  ]
+ },
+ "ignorance": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nodonlik; bilimsizlik",
+    "ex": []
+   }
+  ]
+ },
+ "ignore": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "e’tiborsiz qoldirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "ill": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kasal",
+    "ex": []
+   }
+  ]
+ },
+ "illegal": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noqonuniy",
+    "ex": []
+   }
+  ]
+ },
+ "illness": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kasallik",
+    "ex": []
+   }
+  ]
+ },
+ "illusion": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "illyuziya; aldanish",
+    "ex": []
+   }
+  ]
+ },
+ "illustrate": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tasvirlab bermoq; misol keltirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "illustration": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "rasm; tasvir",
+    "ex": []
+   }
+  ]
+ },
+ "image": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tasvir; obraz",
+    "ex": []
+   }
+  ]
+ },
+ "imagery": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tasvirlar; obrazlar",
+    "ex": []
+   }
+  ]
+ },
+ "imaginary": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xayoliy",
+    "ex": []
+   }
+  ]
+ },
+ "imagination": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tasavvur",
+    "ex": []
+   }
+  ]
+ },
+ "imagine": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tasavvur qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "immediate": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zudlik bilan; darhol",
+    "ex": []
+   }
+  ]
+ },
+ "immediately": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "darhol",
+    "ex": []
+   }
+  ]
+ },
+ "immense": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ulkan; behisob",
+    "ex": []
+   }
+  ]
+ },
+ "immigrant": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "muhojir",
+    "ex": []
+   }
+  ]
+ },
+ "immigration": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "immigratsiya; ko‘chib kelish",
+    "ex": []
+   }
+  ]
+ },
+ "imminent": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yaqinlashib kelayotgan; muqarrar",
+    "ex": []
+   }
+  ]
+ },
+ "immune": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "immunitetli; daxlsiz",
+    "ex": []
+   }
+  ]
+ },
+ "immunity": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "immunitet; daxlsizlik",
+    "ex": []
+   }
+  ]
+ },
+ "impact": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ta’sir; ta’sir qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "impatient": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sabrsiz",
+    "ex": []
+   }
+  ]
+ },
+ "implement": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "amalga oshirmoq; joriy qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "implementation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "amalga oshirish; joriy etish",
+    "ex": []
+   }
+  ]
+ },
+ "implication": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oqibat; nazarda tutilgan ma’no",
+    "ex": []
+   }
+  ]
+ },
+ "imply": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nazarda tutmoq; anglatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "import": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "import; import qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "importance": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ahamiyat",
+    "ex": []
+   }
+  ]
+ },
+ "important": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "muhim",
+    "ex": []
+   }
+  ]
+ },
+ "impose": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zo‘rlab qabul qildirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "impossible": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "imkonsiz",
+    "ex": []
+   }
+  ]
+ },
+ "impress": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taassurot qoldirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "impressed": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taassurot olgan",
+    "ex": []
+   }
+  ]
+ },
+ "impression": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taassurot",
+    "ex": []
+   }
+  ]
+ },
+ "impressive": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taassurot qoldiruvchi",
+    "ex": []
+   }
+  ]
+ },
+ "imprisonment": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qamoqqa olish",
+    "ex": []
+   }
+  ]
+ },
+ "improve": {
+  "ipa": "/ɪmˈpruːv/",
+  "pos": "verb",
+  "senses": [
+   {
+    "en": "to become better, or to make something better",
+    "uz": "yaxshilanmoq; yaxshilamoq, rivojlantirmoq",
+    "ex": [
+     {
+      "en": "My English is improving every month.",
+      "uz": "Ingliz tilim har oy yaxshilanyapti."
+     }
+    ]
+   }
+  ]
+ },
+ "improvement": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yaxshilanish",
+    "ex": []
+   }
+  ]
+ },
+ "in": {
+  "ipa": "",
+  "pos": "preposition, adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichida; -da",
+    "ex": []
+   }
+  ]
+ },
+ "inability": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qodir emaslik; noqobillik",
+    "ex": []
+   }
+  ]
+ },
+ "inadequate": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yetarli bo‘lmagan; nomuvofiq",
+    "ex": []
+   }
+  ]
+ },
+ "inappropriate": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nomunosib; noqulay",
+    "ex": []
+   }
+  ]
+ },
+ "incentive": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "rag‘bat",
+    "ex": []
+   }
+  ]
+ },
+ "inch": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "dyuym",
+    "ex": []
+   }
+  ]
+ },
+ "incidence": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "uchrash chastotasi; holatlar soni",
+    "ex": []
+   }
+  ]
+ },
+ "incident": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hodisa",
+    "ex": []
+   }
+  ]
+ },
+ "inclined": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "moyil",
+    "ex": []
+   }
+  ]
+ },
+ "include": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘z ichiga olmoq",
+    "ex": []
+   }
+  ]
+ },
+ "included": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kiritilgan",
+    "ex": []
+   }
+  ]
+ },
+ "including": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jumladan",
+    "ex": []
+   }
+  ]
+ },
+ "inclusion": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kiritish; qamrab olish",
+    "ex": []
+   }
+  ]
+ },
+ "inclusive": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "barchani qamrab oluvchi; jumlasidan",
+    "ex": []
+   }
+  ]
+ },
+ "income": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "daromad",
+    "ex": []
+   }
+  ]
+ },
+ "incorporate": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘z ichiga olmoq; birlashtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "incorrect": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noto‘g‘ri",
+    "ex": []
+   }
+  ]
+ },
+ "increase": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oshmoq; o‘sish",
+    "ex": []
+   }
+  ]
+ },
+ "increasingly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tobora",
+    "ex": []
+   }
+  ]
+ },
+ "incredible": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishonib bo‘lmas; ajoyib",
+    "ex": []
+   }
+  ]
+ },
+ "incredibly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishonib bo‘lmas darajada",
+    "ex": []
+   }
+  ]
+ },
+ "incur": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "uchramoq; sabab bo‘lmoq (zarar, qarz)",
+    "ex": []
+   }
+  ]
+ },
+ "indeed": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "haqiqatan ham",
+    "ex": []
+   }
+  ]
+ },
+ "independence": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mustaqillik",
+    "ex": []
+   }
+  ]
+ },
+ "independent": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mustaqil",
+    "ex": []
+   }
+  ]
+ },
+ "index": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "indeks; ko‘rsatkich; mundarija",
+    "ex": []
+   }
+  ]
+ },
+ "indicate": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ko‘rsatmoq; ishora qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "indication": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "alomat; belgi",
+    "ex": []
+   }
+  ]
+ },
+ "indicator": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ko‘rsatkich",
+    "ex": []
+   }
+  ]
+ },
+ "indictment": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ayblov xulosasi",
+    "ex": []
+   }
+  ]
+ },
+ "indigenous": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mahalliy; tub aholiga oid",
+    "ex": []
+   }
+  ]
+ },
+ "indirect": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bevosita bo‘lmagan",
+    "ex": []
+   }
+  ]
+ },
+ "individual": {
+  "ipa": "",
+  "pos": "noun, adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "shaxs; yakka",
+    "ex": []
+   }
+  ]
+ },
+ "indoor": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xona ichidagi",
+    "ex": []
+   }
+  ]
+ },
+ "indoors": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichkarida",
+    "ex": []
+   }
+  ]
+ },
+ "induce": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "keltirib chiqarmoq; undamoq",
+    "ex": []
+   }
+  ]
+ },
+ "indulge": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "erkin qo‘ymoq; zavqlanmoq",
+    "ex": []
+   }
+  ]
+ },
+ "industrial": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sanoat",
+    "ex": []
+   }
+  ]
+ },
+ "industry": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sanoat",
+    "ex": []
+   }
+  ]
+ },
+ "inequality": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tengsizlik",
+    "ex": []
+   }
+  ]
+ },
+ "inevitable": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "muqarrar",
+    "ex": []
+   }
+  ]
+ },
+ "infamous": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yomon nom chiqargan; nomi chiqqan",
+    "ex": []
+   }
+  ]
+ },
+ "infant": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chaqaloq; go‘dak",
+    "ex": []
+   }
+  ]
+ },
+ "infect": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuqtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "infection": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "infeksiya; yuqumli kasallik",
+    "ex": []
+   }
+  ]
+ },
+ "infectious": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuqumli",
+    "ex": []
+   }
+  ]
+ },
+ "infer": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xulosa chiqarmoq",
+    "ex": []
+   }
+  ]
+ },
+ "inflation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "inflyatsiya",
+    "ex": []
+   }
+  ]
+ },
+ "inflict": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yetkazmoq (zarar, og‘riq)",
+    "ex": []
+   }
+  ]
+ },
+ "influence": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ta’sir; ta’sir qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "influential": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ta’sirli; nufuzli",
+    "ex": []
+   }
+  ]
+ },
+ "info": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ma’lumot (qisqa)",
+    "ex": []
+   }
+  ]
+ },
+ "inform": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xabardor qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "informal": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "norasmiy",
+    "ex": []
+   }
+  ]
+ },
+ "information": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ma’lumot",
+    "ex": []
+   }
+  ]
+ },
+ "infrastructure": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "infratuzilma",
+    "ex": []
+   }
+  ]
+ },
+ "ingredient": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tarkibiy qism; masalliq",
+    "ex": []
+   }
+  ]
+ },
+ "inhabitant": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aholi; yashovchi",
+    "ex": []
+   }
+  ]
+ },
+ "inherent": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xos; ichki; tabiiy",
+    "ex": []
+   }
+  ]
+ },
+ "inherit": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "meros qilib olmoq",
+    "ex": []
+   }
+  ]
+ },
+ "inhibit": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "to‘sqinlik qilmoq; sekinlashtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "initial": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "dastlabki",
+    "ex": []
+   }
+  ]
+ },
+ "initially": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "dastlab",
+    "ex": []
+   }
+  ]
+ },
+ "initiate": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "boshlamoq; tashabbus ko‘rsatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "initiative": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tashabbus",
+    "ex": []
+   }
+  ]
+ },
+ "inject": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ukol qilmoq; kiritmoq",
+    "ex": []
+   }
+  ]
+ },
+ "injection": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ukol; inyeksiya",
+    "ex": []
+   }
+  ]
+ },
+ "injure": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yaralamoq",
+    "ex": []
+   }
+  ]
+ },
+ "injured": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yaralangan",
+    "ex": []
+   }
+  ]
+ },
+ "injury": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jarohat",
+    "ex": []
+   }
+  ]
+ },
+ "injustice": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "adolatsizlik",
+    "ex": []
+   }
+  ]
+ },
+ "ink": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "siyoh; bo‘yoq",
+    "ex": []
+   }
+  ]
+ },
+ "inmate": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mahbus; qamoqxona aholisi",
+    "ex": []
+   }
+  ]
+ },
+ "inner": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichki",
+    "ex": []
+   }
+  ]
+ },
+ "innocent": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "begunoh",
+    "ex": []
+   }
+  ]
+ },
+ "innovation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yangilik; innovatsiya",
+    "ex": []
+   }
+  ]
+ },
+ "innovative": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "innovatsion; yangilikka asoslangan",
+    "ex": []
+   }
+  ]
+ },
+ "input": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kiritilgan ma’lumot; hissa",
+    "ex": []
+   }
+  ]
+ },
+ "inquiry": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "so‘rov; tergov",
+    "ex": []
+   }
+  ]
+ },
+ "insect": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hasharot",
+    "ex": []
+   }
+  ]
+ },
+ "insert": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kiritmoq; joylashtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "inside": {
+  "ipa": "",
+  "pos": "preposition, adverb, noun, adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichida; ichkarida",
+    "ex": []
+   }
+  ]
+ },
+ "insider": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichki ma’lumotga ega shaxs",
+    "ex": []
+   }
+  ]
+ },
+ "insight": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chuqur anglash; tushuncha",
+    "ex": []
+   }
+  ]
+ },
+ "insist": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "talab qilmoq; turib olmoq",
+    "ex": []
+   }
+  ]
+ },
+ "inspect": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tekshirmoq; qarab chiqmoq",
+    "ex": []
+   }
+  ]
+ },
+ "inspection": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tekshiruv; inspeksiya",
+    "ex": []
+   }
+  ]
+ },
+ "inspector": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "inspektor; nazoratchi",
+    "ex": []
+   }
+  ]
+ },
+ "inspiration": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ilhom",
+    "ex": []
+   }
+  ]
+ },
+ "inspire": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ilhomlantirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "install": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘rnatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "installation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘rnatish; qurilma",
+    "ex": []
+   }
+  ]
+ },
+ "instance": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "holat; misol",
+    "ex": []
+   }
+  ]
+ },
+ "instant": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zudlik bilan; bir zumda",
+    "ex": []
+   }
+  ]
+ },
+ "instantly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "darhol; bir zumda",
+    "ex": []
+   }
+  ]
+ },
+ "instead": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘rniga",
+    "ex": []
+   }
+  ]
+ },
+ "instead-of": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘rniga",
+    "ex": []
+   }
+  ]
+ },
+ "instinct": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "instinkt; ichki tuyg‘u",
+    "ex": []
+   }
+  ]
+ },
+ "institute": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "institut",
+    "ex": []
+   }
+  ]
+ },
+ "institution": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "muassasa",
+    "ex": []
+   }
+  ]
+ },
+ "institutional": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "institutsional; muassasaga oid",
+    "ex": []
+   }
+  ]
+ },
+ "instruct": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ko‘rsatma bermoq; o‘rgatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "instruction": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ko‘rsatma",
+    "ex": []
+   }
+  ]
+ },
+ "instructor": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "instruktor",
+    "ex": []
+   }
+  ]
+ },
+ "instrument": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "asbob; cholg‘u",
+    "ex": []
+   }
+  ]
+ },
+ "instrumental": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "muhim rol o‘ynovchi; cholg‘u",
+    "ex": []
+   }
+  ]
+ },
+ "insufficient": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yetarli emas",
+    "ex": []
+   }
+  ]
+ },
+ "insult": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "haqorat",
+    "ex": []
+   }
+  ]
+ },
+ "insurance": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sug‘urta",
+    "ex": []
+   }
+  ]
+ },
+ "intact": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "butun; shikastlanmagan",
+    "ex": []
+   }
+  ]
+ },
+ "intake": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qabul qilish; iste’mol",
+    "ex": []
+   }
+  ]
+ },
+ "integral": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ajralmas; ajralmas qism bo‘lgan",
+    "ex": []
+   }
+  ]
+ },
+ "integrate": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "birlashtirmoq; integratsiya qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "integrated": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "integratsiyalashgan; birlashtirilgan",
+    "ex": []
+   }
+  ]
+ },
+ "integration": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "integratsiya; birlashish",
+    "ex": []
+   }
+  ]
+ },
+ "integrity": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "halollik; yaxlitlik",
+    "ex": []
+   }
+  ]
+ },
+ "intellectual-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aqliy; intellektual",
+    "ex": []
+   }
+  ]
+ },
+ "intellectual-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ziyoli; intellektual",
+    "ex": []
+   }
+  ]
+ },
+ "intelligence": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aql; razvedka",
+    "ex": []
+   }
+  ]
+ },
+ "intelligent": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aqlli",
+    "ex": []
+   }
+  ]
+ },
+ "intend": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "niyat qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "intended": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mo‘ljallangan",
+    "ex": []
+   }
+  ]
+ },
+ "intense": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kuchli; zo‘r",
+    "ex": []
+   }
+  ]
+ },
+ "intensify": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kuchaytirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "intensity": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kuchlilik; intensivlik",
+    "ex": []
+   }
+  ]
+ },
+ "intensive": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jadal; intensiv",
+    "ex": []
+   }
+  ]
+ },
+ "intent": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "niyat; maqsad",
+    "ex": []
+   }
+  ]
+ },
+ "intention": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "niyat",
+    "ex": []
+   }
+  ]
+ },
+ "interact": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘zaro ta’sir qilmoq; muloqotda bo‘lmoq",
+    "ex": []
+   }
+  ]
+ },
+ "interaction": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘zaro ta’sir",
+    "ex": []
+   }
+  ]
+ },
+ "interactive": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "interaktiv; o‘zaro ta’sirli",
+    "ex": []
+   }
+  ]
+ },
+ "interest": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qiziqish; qiziqtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "interested": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qiziqqan",
+    "ex": []
+   }
+  ]
+ },
+ "interesting": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qiziqarli",
+    "ex": []
+   }
+  ]
+ },
+ "interface": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "interfeys; aloqa vositasi",
+    "ex": []
+   }
+  ]
+ },
+ "interfere": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aralashmoq; xalaqit bermoq",
+    "ex": []
+   }
+  ]
+ },
+ "interference": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aralashuv; xalaqit",
+    "ex": []
+   }
+  ]
+ },
+ "interim": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "vaqtinchalik; oraliq",
+    "ex": []
+   }
+  ]
+ },
+ "interior": {
+  "ipa": "",
+  "pos": "noun, adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichki qism; ichki",
+    "ex": []
+   }
+  ]
+ },
+ "internal": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichki",
+    "ex": []
+   }
+  ]
+ },
+ "international": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xalqaro",
+    "ex": []
+   }
+  ]
+ },
+ "internet": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "internet",
+    "ex": []
+   }
+  ]
+ },
+ "interpret": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "izohlamoq; sharhlamoq",
+    "ex": []
+   }
+  ]
+ },
+ "interpretation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "izoh; talqin",
+    "ex": []
+   }
+  ]
+ },
+ "interrupt": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "gapini bo‘lmoq; to‘xtatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "interval": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oraliq; tanaffus",
+    "ex": []
+   }
+  ]
+ },
+ "intervene": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aralashmoq",
+    "ex": []
+   }
+  ]
+ },
+ "intervention": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aralashuv",
+    "ex": []
+   }
+  ]
+ },
+ "interview": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "intervyu; intervyu olmoq",
+    "ex": []
+   }
+  ]
+ },
+ "intimate": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yaqin; samimiy; shaxsiy",
+    "ex": []
+   }
+  ]
+ },
+ "into": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichiga",
+    "ex": []
+   }
+  ]
+ },
+ "intriguing": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qiziqarli; sirli",
+    "ex": []
+   }
+  ]
+ },
+ "introduce": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tanishtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "introduction": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kirish; tanishtirish",
+    "ex": []
+   }
+  ]
+ },
+ "invade": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bostirib kirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "invasion": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bosqin",
+    "ex": []
+   }
+  ]
+ },
+ "invent": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ixtiro qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "invention": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ixtiro",
+    "ex": []
+   }
+  ]
+ },
+ "invest": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sarmoya kiritmoq",
+    "ex": []
+   }
+  ]
+ },
+ "investigate": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tekshirmoq; tergov qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "investigation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tergov; tadqiqot",
+    "ex": []
+   }
+  ]
+ },
+ "investigator": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tergovchi; tadqiqotchi",
+    "ex": []
+   }
+  ]
+ },
+ "investment": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sarmoya",
+    "ex": []
+   }
+  ]
+ },
+ "investor": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "investor; sarmoyador",
+    "ex": []
+   }
+  ]
+ },
+ "invisible": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ko‘zga ko‘rinmas",
+    "ex": []
+   }
+  ]
+ },
+ "invitation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taklifnoma",
+    "ex": []
+   }
+  ]
+ },
+ "invite": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "taklif qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "invoke": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "murojaat qilmoq; chaqirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "involve": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jalb qilmoq; o‘z ichiga olmoq",
+    "ex": []
+   }
+  ]
+ },
+ "involved": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishtirok etgan; jalb qilingan",
+    "ex": []
+   }
+  ]
+ },
+ "involvement": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishtirok; aralashuv",
+    "ex": []
+   }
+  ]
+ },
+ "iron": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "temir; dazmol",
+    "ex": []
+   }
+  ]
+ },
+ "ironically": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kinoya bilan; qiziq tarzda",
+    "ex": []
+   }
+  ]
+ },
+ "irony": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kinoya; istehzo",
+    "ex": []
+   }
+  ]
+ },
+ "irrelevant": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "aloqasiz; ahamiyatsiz",
+    "ex": []
+   }
+  ]
+ },
+ "island": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "orol",
+    "ex": []
+   }
+  ]
+ },
+ "isolate": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ajratmoq; yakkalamoq",
+    "ex": []
+   }
+  ]
+ },
+ "isolated": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yakkalangan; uzoqda joylashgan",
+    "ex": []
+   }
+  ]
+ },
+ "isolation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yakkalanish; ajratish",
+    "ex": []
+   }
+  ]
+ },
+ "issue-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "masala; muammo",
+    "ex": []
+   }
+  ]
+ },
+ "issue-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chiqarmoq; e’lon qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "it-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "axborot texnologiyalari",
+    "ex": []
+   }
+  ]
+ },
+ "it-pronoun": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "u; bu (jonsiz)",
+    "ex": []
+   }
+  ]
+ },
+ "item": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "buyum; band",
+    "ex": []
+   }
+  ]
+ },
+ "its": {
+  "ipa": "",
+  "pos": "determiner",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "uning (jonsiz)",
+    "ex": []
+   }
+  ]
+ },
+ "itself": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘zi (jonsiz)",
+    "ex": []
+   }
+  ]
+ }
+}

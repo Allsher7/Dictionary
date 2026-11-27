@@ -1,0 +1,938 @@
+{
+ "ugly": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xunuk",
+    "ex": []
+   }
+  ]
+ },
+ "ultimate": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oxirgi; eng yuqori",
+    "ex": []
+   }
+  ]
+ },
+ "ultimately": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oxir-oqibat",
+    "ex": []
+   }
+  ]
+ },
+ "umbrella": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "soyabon",
+    "ex": []
+   }
+  ]
+ },
+ "unable": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qodir emas",
+    "ex": []
+   }
+  ]
+ },
+ "unacceptable": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qabul qilib bo‘lmaydigan",
+    "ex": []
+   }
+  ]
+ },
+ "uncertainty": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noaniqlik",
+    "ex": []
+   }
+  ]
+ },
+ "uncle": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "amaki; tog‘a",
+    "ex": []
+   }
+  ]
+ },
+ "uncomfortable": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noqulay",
+    "ex": []
+   }
+  ]
+ },
+ "unconscious": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hushsiz; ongsiz",
+    "ex": []
+   }
+  ]
+ },
+ "under": {
+  "ipa": "",
+  "pos": "preposition, adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ostida",
+    "ex": []
+   }
+  ]
+ },
+ "undergo": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "boshdan kechirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "underground": {
+  "ipa": "",
+  "pos": "adjective, adverb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yer osti",
+    "ex": []
+   }
+  ]
+ },
+ "underlying": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "asosiy; yashirin",
+    "ex": []
+   }
+  ]
+ },
+ "undermine": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zaiflashtirmoq; poydevorini yemirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "understand": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tushunmoq",
+    "ex": []
+   }
+  ]
+ },
+ "understanding": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tushunish",
+    "ex": []
+   }
+  ]
+ },
+ "undertake": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zimmasiga olmoq; boshlamoq",
+    "ex": []
+   }
+  ]
+ },
+ "underwear": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichki kiyim",
+    "ex": []
+   }
+  ]
+ },
+ "undoubtedly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "shubhasiz",
+    "ex": []
+   }
+  ]
+ },
+ "unemployed": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishsiz",
+    "ex": []
+   }
+  ]
+ },
+ "unemployment": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishsizlik",
+    "ex": []
+   }
+  ]
+ },
+ "unexpected": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kutilmagan",
+    "ex": []
+   }
+  ]
+ },
+ "unfair": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "adolatsiz",
+    "ex": []
+   }
+  ]
+ },
+ "unfold": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ochilmoq; rivojlanmoq",
+    "ex": []
+   }
+  ]
+ },
+ "unfortunate": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "baxtsiz; afsuslanarli",
+    "ex": []
+   }
+  ]
+ },
+ "unfortunately": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "afsuski",
+    "ex": []
+   }
+  ]
+ },
+ "unhappy": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "baxtsiz; xafa",
+    "ex": []
+   }
+  ]
+ },
+ "uniform": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "forma",
+    "ex": []
+   }
+  ]
+ },
+ "unify": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "birlashtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "union": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ittifoq; kasaba uyushmasi",
+    "ex": []
+   }
+  ]
+ },
+ "unique": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noyob; yagona",
+    "ex": []
+   }
+  ]
+ },
+ "unit": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "birlik; bo‘lim",
+    "ex": []
+   }
+  ]
+ },
+ "unite": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "birlashtirmoq; birlashmoq",
+    "ex": []
+   }
+  ]
+ },
+ "united": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "birlashgan",
+    "ex": []
+   }
+  ]
+ },
+ "unity": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "birlik; ahillik",
+    "ex": []
+   }
+  ]
+ },
+ "universal": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "umumiy; universal",
+    "ex": []
+   }
+  ]
+ },
+ "universe": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "olam; koinot",
+    "ex": []
+   }
+  ]
+ },
+ "university": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "universitet",
+    "ex": []
+   }
+  ]
+ },
+ "unknown": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noma’lum",
+    "ex": []
+   }
+  ]
+ },
+ "unless": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "agar ... emas bo‘lsa",
+    "ex": []
+   }
+  ]
+ },
+ "unlike": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "farqli o‘laroq",
+    "ex": []
+   }
+  ]
+ },
+ "unlikely": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ehtimoldan yiroq",
+    "ex": []
+   }
+  ]
+ },
+ "unnecessary": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "keraksiz",
+    "ex": []
+   }
+  ]
+ },
+ "unpleasant": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yoqimsiz",
+    "ex": []
+   }
+  ]
+ },
+ "unprecedented": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "misli ko‘rilmagan",
+    "ex": []
+   }
+  ]
+ },
+ "until": {
+  "ipa": "",
+  "pos": "conjunction, preposition",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "-gacha",
+    "ex": []
+   }
+  ]
+ },
+ "unusual": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noodatiy",
+    "ex": []
+   }
+  ]
+ },
+ "unveil": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ochmoq; oshkor qilmoq; taqdim etmoq",
+    "ex": []
+   }
+  ]
+ },
+ "up": {
+  "ipa": "",
+  "pos": "adverb, preposition",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tepaga",
+    "ex": []
+   }
+  ]
+ },
+ "upcoming": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kelgusi; yaqinlashayotgan",
+    "ex": []
+   }
+  ]
+ },
+ "update": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yangilamoq; yangilanish",
+    "ex": []
+   }
+  ]
+ },
+ "upgrade": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yangilamoq; yangilash",
+    "ex": []
+   }
+  ]
+ },
+ "uphold": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qo‘llab-quvvatlamoq; himoya qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "upon": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ustida; -gach",
+    "ex": []
+   }
+  ]
+ },
+ "upper": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuqori",
+    "ex": []
+   }
+  ]
+ },
+ "upset": {
+  "ipa": "",
+  "pos": "adjective, verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xafa; xafa qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "upstairs-adverb": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuqorida; yuqori qavatda",
+    "ex": []
+   }
+  ]
+ },
+ "upstairs-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuqori qavatdagi",
+    "ex": []
+   }
+  ]
+ },
+ "upwards": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuqoriga qarab",
+    "ex": []
+   }
+  ]
+ },
+ "urban": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "shahar",
+    "ex": []
+   }
+  ]
+ },
+ "urge": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "undamoq; zo‘r berib talab qilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "urgent": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "shoshilinch",
+    "ex": []
+   }
+  ]
+ },
+ "us": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bizni; bizga",
+    "ex": []
+   }
+  ]
+ },
+ "usage": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qo‘llanilishi; ishlatilishi",
+    "ex": []
+   }
+  ]
+ },
+ "use-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishlatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "use-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "foydalanish; qo‘llash",
+    "ex": []
+   }
+  ]
+ },
+ "used": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishlatilgan",
+    "ex": []
+   }
+  ]
+ },
+ "used-to-modal-verb": {
+  "ipa": "",
+  "pos": "modal verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oldin ... edi (odat)",
+    "ex": []
+   }
+  ]
+ },
+ "used-to-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "odatlangan",
+    "ex": []
+   }
+  ]
+ },
+ "useful": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "foydali",
+    "ex": []
+   }
+  ]
+ },
+ "useless": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "foydasiz",
+    "ex": []
+   }
+  ]
+ },
+ "user": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "foydalanuvchi",
+    "ex": []
+   }
+  ]
+ },
+ "usual": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "odatiy",
+    "ex": []
+   }
+  ]
+ },
+ "usually": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "odatda",
+    "ex": []
+   }
+  ]
+ },
+ "utility": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kommunal xizmat; foydalilik",
+    "ex": []
+   }
+  ]
+ },
+ "utilize": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "foydalanmoq",
+    "ex": []
+   }
+  ]
+ },
+ "utterly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "butunlay; mutlaqo",
+    "ex": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "jacket": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kurtka; pidjak",
+    "ex": []
+   }
+  ]
+ },
+ "jail": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qamoqxona; qamamoq",
+    "ex": []
+   }
+  ]
+ },
+ "jam": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "murabbo; tiqilinch",
+    "ex": []
+   }
+  ]
+ },
+ "january": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yanvar",
+    "ex": []
+   }
+  ]
+ },
+ "jazz": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jaz",
+    "ex": []
+   }
+  ]
+ },
+ "jeans": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jinsi",
+    "ex": []
+   }
+  ]
+ },
+ "jet": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "reaktiv samolyot; oqim",
+    "ex": []
+   }
+  ]
+ },
+ "jewellery": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zargarlik buyumlari",
+    "ex": []
+   }
+  ]
+ },
+ "job": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ish; kasb",
+    "ex": []
+   }
+  ]
+ },
+ "join": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qo‘shilmoq",
+    "ex": []
+   }
+  ]
+ },
+ "joint": {
+  "ipa": "",
+  "pos": "adjective, noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qo‘shma; bo‘g‘im; birgalikdagi",
+    "ex": []
+   }
+  ]
+ },
+ "joke": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hazil; hazillashmoq",
+    "ex": []
+   }
+  ]
+ },
+ "journal": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jurnal; kundalik",
+    "ex": []
+   }
+  ]
+ },
+ "journalism": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jurnalistika",
+    "ex": []
+   }
+  ]
+ },
+ "journalist": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jurnalist",
+    "ex": []
+   }
+  ]
+ },
+ "journey": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sayohat; yo‘l",
+    "ex": []
+   }
+  ]
+ },
+ "joy": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "quvonch",
+    "ex": []
+   }
+  ]
+ },
+ "judge": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sudya; hukm chiqarmoq",
+    "ex": []
+   }
+  ]
+ },
+ "judgement": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hukm; baho",
+    "ex": []
+   }
+  ]
+ },
+ "judicial": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sud; sudlovga oid",
+    "ex": []
+   }
+  ]
+ },
+ "juice": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sharbat",
+    "ex": []
+   }
+  ]
+ },
+ "july": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "iyul",
+    "ex": []
+   }
+  ]
+ },
+ "jump": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sakramoq; sakrash",
+    "ex": []
+   }
+  ]
+ },
+ "junction": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chorraha; tutashgan joy",
+    "ex": []
+   }
+  ]
+ },
+ "june": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "iyun",
+    "ex": []
+   }
+  ]
+ },
+ "junior": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kichik; yosh",
+    "ex": []
+   }
+  ]
+ },
+ "jurisdiction": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yurisdiksiya; vakolat doirasi",
+    "ex": []
+   }
+  ]
+ },
+ "jury": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hakamlar hay’ati; sudlov hay’ati",
+    "ex": []
+   }
+  ]
+ },
+ "just-adverb": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "faqat; hozirgina",
+    "ex": []
+   }
+  ]
+ },
+ "just-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "adolatli",
+    "ex": []
+   }
+  ]
+ },
+ "justice": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "adolat; sudlov",
+    "ex": []
+   }
+  ]
+ },
+ "justification": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oqlash; asos",
+    "ex": []
+   }
+  ]
+ },
+ "justify": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oqlamoq",
+    "ex": []
+   }
+  ]
+ }
+}

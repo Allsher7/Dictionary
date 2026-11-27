@@ -1,0 +1,2008 @@
+{
+ "wage": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ish haqi",
+    "ex": []
+   }
+  ]
+ },
+ "wait-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kutmoq",
+    "ex": []
+   }
+  ]
+ },
+ "wait-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kutish",
+    "ex": []
+   }
+  ]
+ },
+ "waiter": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ofitsiant",
+    "ex": []
+   }
+  ]
+ },
+ "wake": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "uyg‘onmoq",
+    "ex": []
+   }
+  ]
+ },
+ "walk": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yurmoq; piyoda sayr",
+    "ex": []
+   }
+  ]
+ },
+ "wall": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "devor",
+    "ex": []
+   }
+  ]
+ },
+ "wander": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kezmoq; sargardon yurmoq",
+    "ex": []
+   }
+  ]
+ },
+ "want": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xohlamoq",
+    "ex": []
+   }
+  ]
+ },
+ "war": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "urush",
+    "ex": []
+   }
+  ]
+ },
+ "ward": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "palata; okrug",
+    "ex": []
+   }
+  ]
+ },
+ "warehouse": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ombor",
+    "ex": []
+   }
+  ]
+ },
+ "warfare": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "urush olib borish; urush",
+    "ex": []
+   }
+  ]
+ },
+ "warm-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "iliq",
+    "ex": []
+   }
+  ]
+ },
+ "warm-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "isitmoq",
+    "ex": []
+   }
+  ]
+ },
+ "warming": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "isish",
+    "ex": []
+   }
+  ]
+ },
+ "warn": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ogohlantirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "warning": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ogohlantirish",
+    "ex": []
+   }
+  ]
+ },
+ "warrant": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "order; asos; asoslamoq",
+    "ex": []
+   }
+  ]
+ },
+ "warrior": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jangchi",
+    "ex": []
+   }
+  ]
+ },
+ "wash-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuvmoq",
+    "ex": []
+   }
+  ]
+ },
+ "wash-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yuvish",
+    "ex": []
+   }
+  ]
+ },
+ "washing": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kir yuvish; kir",
+    "ex": []
+   }
+  ]
+ },
+ "waste": {
+  "ipa": "",
+  "pos": "noun, verb, adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "isrof; isrof qilmoq; keraksiz",
+    "ex": []
+   }
+  ]
+ },
+ "watch": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tomosha qilmoq; soat",
+    "ex": []
+   }
+  ]
+ },
+ "water-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "suv",
+    "ex": []
+   }
+  ]
+ },
+ "water-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sug‘ormoq",
+    "ex": []
+   }
+  ]
+ },
+ "wave-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "to‘lqin",
+    "ex": []
+   }
+  ]
+ },
+ "wave-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qo‘l silkitmoq",
+    "ex": []
+   }
+  ]
+ },
+ "way-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yo‘l; usul",
+    "ex": []
+   }
+  ]
+ },
+ "way-adverb": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ancha; juda (ravish)",
+    "ex": []
+   }
+  ]
+ },
+ "we": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "biz",
+    "ex": []
+   }
+  ]
+ },
+ "weak": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zaif",
+    "ex": []
+   }
+  ]
+ },
+ "weaken": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zaiflashtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "weakness": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "zaiflik",
+    "ex": []
+   }
+  ]
+ },
+ "wealth": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "boylik",
+    "ex": []
+   }
+  ]
+ },
+ "wealthy": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "boy",
+    "ex": []
+   }
+  ]
+ },
+ "weapon": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qurol",
+    "ex": []
+   }
+  ]
+ },
+ "wear": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kiymoq",
+    "ex": []
+   }
+  ]
+ },
+ "weather": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ob-havo",
+    "ex": []
+   }
+  ]
+ },
+ "weave": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "to‘qimoq",
+    "ex": []
+   }
+  ]
+ },
+ "web": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tarmoq; veb",
+    "ex": []
+   }
+  ]
+ },
+ "website": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "veb-sayt",
+    "ex": []
+   }
+  ]
+ },
+ "wedding": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "to‘y",
+    "ex": []
+   }
+  ]
+ },
+ "wednesday": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chorshanba",
+    "ex": []
+   }
+  ]
+ },
+ "weed": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "begona o‘t",
+    "ex": []
+   }
+  ]
+ },
+ "week": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hafta",
+    "ex": []
+   }
+  ]
+ },
+ "weekend": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "dam olish kunlari",
+    "ex": []
+   }
+  ]
+ },
+ "weekly": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "haftalik",
+    "ex": []
+   }
+  ]
+ },
+ "weigh": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tortmoq; og‘irligi ... bo‘lmoq",
+    "ex": []
+   }
+  ]
+ },
+ "weight": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "og‘irlik; vazn",
+    "ex": []
+   }
+  ]
+ },
+ "weird": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘alati; ajib",
+    "ex": []
+   }
+  ]
+ },
+ "welcome-exclamation-verb-adjective": {
+  "ipa": "",
+  "pos": "exclamation, verb, adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xush kelibsiz; kutib olmoq; kutib olinadigan",
+    "ex": []
+   }
+  ]
+ },
+ "welcome-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xush kelibsiz (ot)",
+    "ex": []
+   }
+  ]
+ },
+ "welfare": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "farovonlik; ijtimoiy ta’minot",
+    "ex": []
+   }
+  ]
+ },
+ "well-adverb-adjective-exclamation": {
+  "ipa": "",
+  "pos": "adverb, adjective, exclamation",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yaxshi",
+    "ex": []
+   }
+  ]
+ },
+ "well-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "quduq",
+    "ex": []
+   }
+  ]
+ },
+ "well-being": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "farovonlik",
+    "ex": []
+   }
+  ]
+ },
+ "west": {
+  "ipa": "",
+  "pos": "noun, adjective, adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘arb",
+    "ex": []
+   }
+  ]
+ },
+ "western": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘arbiy",
+    "ex": []
+   }
+  ]
+ },
+ "wet": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nam; ho‘l",
+    "ex": []
+   }
+  ]
+ },
+ "what": {
+  "ipa": "",
+  "pos": "pronoun, determiner",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nima; qanday",
+    "ex": []
+   }
+  ]
+ },
+ "whatever": {
+  "ipa": "",
+  "pos": "determiner, pronoun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nima bo‘lsa ham",
+    "ex": []
+   }
+  ]
+ },
+ "whatsoever": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "umuman; hech qanday",
+    "ex": []
+   }
+  ]
+ },
+ "wheat": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bug‘doy",
+    "ex": []
+   }
+  ]
+ },
+ "wheel": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘ildirak",
+    "ex": []
+   }
+  ]
+ },
+ "when": {
+  "ipa": "",
+  "pos": "adverb, pronoun, conjunction",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qachon",
+    "ex": []
+   }
+  ]
+ },
+ "whenever": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qachon bo‘lmasin",
+    "ex": []
+   }
+  ]
+ },
+ "where": {
+  "ipa": "",
+  "pos": "adverb, conjunction",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qayerda",
+    "ex": []
+   }
+  ]
+ },
+ "whereas": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "holbuki; aksincha",
+    "ex": []
+   }
+  ]
+ },
+ "wherever": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qayerda bo‘lmasin",
+    "ex": []
+   }
+  ]
+ },
+ "whether": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "-mi; yoki",
+    "ex": []
+   }
+  ]
+ },
+ "which": {
+  "ipa": "",
+  "pos": "pronoun, determiner",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qaysi",
+    "ex": []
+   }
+  ]
+ },
+ "while-conjunction": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "vaqtda; -ganda",
+    "ex": []
+   }
+  ]
+ },
+ "while-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bir muddat",
+    "ex": []
+   }
+  ]
+ },
+ "whilst": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "-ganda; holbuki",
+    "ex": []
+   }
+  ]
+ },
+ "whip": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qamchilamoq; ko‘pirtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "whisper": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "pichirlamoq; pichirlash",
+    "ex": []
+   }
+  ]
+ },
+ "white": {
+  "ipa": "",
+  "pos": "adjective, noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "oq",
+    "ex": []
+   }
+  ]
+ },
+ "who": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kim",
+    "ex": []
+   }
+  ]
+ },
+ "whoever": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kim bo‘lmasin",
+    "ex": []
+   }
+  ]
+ },
+ "whole-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "butun",
+    "ex": []
+   }
+  ]
+ },
+ "whole-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "butun; yaxlit narsa",
+    "ex": []
+   }
+  ]
+ },
+ "wholly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "butunlay",
+    "ex": []
+   }
+  ]
+ },
+ "whom": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kimni; kimga",
+    "ex": []
+   }
+  ]
+ },
+ "whose": {
+  "ipa": "",
+  "pos": "determiner, pronoun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kimning",
+    "ex": []
+   }
+  ]
+ },
+ "why": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nega",
+    "ex": []
+   }
+  ]
+ },
+ "wi-fi": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "Wi-Fi; simsiz internet",
+    "ex": []
+   }
+  ]
+ },
+ "wide": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "keng",
+    "ex": []
+   }
+  ]
+ },
+ "widely": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "keng; keng miqyosda",
+    "ex": []
+   }
+  ]
+ },
+ "widen": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kengaytirmoq; kengaymoq",
+    "ex": []
+   }
+  ]
+ },
+ "widespread": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "keng tarqalgan",
+    "ex": []
+   }
+  ]
+ },
+ "widow": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "beva",
+    "ex": []
+   }
+  ]
+ },
+ "width": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kenglik",
+    "ex": []
+   }
+  ]
+ },
+ "wife": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xotin; turmush o‘rtog‘i",
+    "ex": []
+   }
+  ]
+ },
+ "wild": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yovvoyi",
+    "ex": []
+   }
+  ]
+ },
+ "wildfire": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘rmon yong‘ini",
+    "ex": []
+   }
+  ]
+ },
+ "wildlife": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yovvoyi tabiat",
+    "ex": []
+   }
+  ]
+ },
+ "will-modal-verb": {
+  "ipa": "",
+  "pos": "modal verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "-adi (kelasi zamon)",
+    "ex": []
+   }
+  ]
+ },
+ "will-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "iroda; vasiyatnoma",
+    "ex": []
+   }
+  ]
+ },
+ "willing": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tayyor; rozi",
+    "ex": []
+   }
+  ]
+ },
+ "willingness": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tayyorlik; xohish",
+    "ex": []
+   }
+  ]
+ },
+ "win-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘alaba qozonmoq",
+    "ex": []
+   }
+  ]
+ },
+ "win-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘alaba",
+    "ex": []
+   }
+  ]
+ },
+ "wind-1": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "shamol",
+    "ex": [],
+    "sense_no": 1
+   }
+  ]
+ },
+ "wind-2": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘ramoq; buramoq",
+    "ex": [],
+    "sense_no": 2
+   }
+  ]
+ },
+ "window": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "deraza",
+    "ex": []
+   }
+  ]
+ },
+ "wine": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "vino",
+    "ex": []
+   }
+  ]
+ },
+ "wing": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qanot",
+    "ex": []
+   }
+  ]
+ },
+ "winner": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "g‘olib",
+    "ex": []
+   }
+  ]
+ },
+ "winter": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qish",
+    "ex": []
+   }
+  ]
+ },
+ "wipe": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "artmoq; o‘chirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "wire": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sim",
+    "ex": []
+   }
+  ]
+ },
+ "wisdom": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "donolik",
+    "ex": []
+   }
+  ]
+ },
+ "wise": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "dono",
+    "ex": []
+   }
+  ]
+ },
+ "wish": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xohlamoq; orzu",
+    "ex": []
+   }
+  ]
+ },
+ "wit": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hazil tuyg‘usi; zakovat",
+    "ex": []
+   }
+  ]
+ },
+ "with": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bilan",
+    "ex": []
+   }
+  ]
+ },
+ "withdraw": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chiqarib olmoq; orqaga chekinmoq",
+    "ex": []
+   }
+  ]
+ },
+ "withdrawal": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chiqarib olish; chekinish",
+    "ex": []
+   }
+  ]
+ },
+ "within": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ichida; doirasida",
+    "ex": []
+   }
+  ]
+ },
+ "without": {
+  "ipa": "",
+  "pos": "preposition",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "-siz",
+    "ex": []
+   }
+  ]
+ },
+ "witness": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "guvoh; guvoh bo‘lmoq",
+    "ex": []
+   }
+  ]
+ },
+ "woman": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ayol",
+    "ex": []
+   }
+  ]
+ },
+ "wonder": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hayron bo‘lmoq; hayrat",
+    "ex": []
+   }
+  ]
+ },
+ "wonderful": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ajoyib",
+    "ex": []
+   }
+  ]
+ },
+ "wood": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yog‘och; o‘rmon",
+    "ex": []
+   }
+  ]
+ },
+ "wooden": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yog‘ochdan yasalgan",
+    "ex": []
+   }
+  ]
+ },
+ "wool": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "jun",
+    "ex": []
+   }
+  ]
+ },
+ "word": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "so‘z",
+    "ex": []
+   }
+  ]
+ },
+ "work": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishlamoq; ish",
+    "ex": []
+   }
+  ]
+ },
+ "worker": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishchi",
+    "ex": []
+   }
+  ]
+ },
+ "workforce": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishchi kuchi",
+    "ex": []
+   }
+  ]
+ },
+ "working": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ishlaydigan; ish",
+    "ex": []
+   }
+  ]
+ },
+ "workout": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "mashq; badantarbiya",
+    "ex": []
+   }
+  ]
+ },
+ "workplace": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ish joyi",
+    "ex": []
+   }
+  ]
+ },
+ "workshop": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ustaxona; seminar; amaliy mashg‘ulot",
+    "ex": []
+   }
+  ]
+ },
+ "world": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "dunyo",
+    "ex": []
+   }
+  ]
+ },
+ "worldwide": {
+  "ipa": "",
+  "pos": "adjective, adverb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "butun dunyo bo‘ylab",
+    "ex": []
+   }
+  ]
+ },
+ "worm": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qurt",
+    "ex": []
+   }
+  ]
+ },
+ "worried": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xavotirda",
+    "ex": []
+   }
+  ]
+ },
+ "worry-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "xavotirlanmoq",
+    "ex": []
+   }
+  ]
+ },
+ "worry-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tashvish",
+    "ex": []
+   }
+  ]
+ },
+ "worse-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "battarroq",
+    "ex": []
+   }
+  ]
+ },
+ "worse-adverb": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "battarroq (ravish)",
+    "ex": []
+   }
+  ]
+ },
+ "worse-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "battarroq narsa",
+    "ex": []
+   }
+  ]
+ },
+ "worsen": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yomonlashmoq; yomonlashtirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "worship": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ibodat; sig‘inmoq",
+    "ex": []
+   }
+  ]
+ },
+ "worst-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "eng yomon",
+    "ex": []
+   }
+  ]
+ },
+ "worst-adverb": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "eng yomon (ravish)",
+    "ex": []
+   }
+  ]
+ },
+ "worst-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "eng yomoni",
+    "ex": []
+   }
+  ]
+ },
+ "worth-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qiymatiga arziydigan",
+    "ex": []
+   }
+  ]
+ },
+ "worth-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qiymat; baho",
+    "ex": []
+   }
+  ]
+ },
+ "worthwhile": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "qiymatiga arziydigan; foydali",
+    "ex": []
+   }
+  ]
+ },
+ "worthy": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "munosib; loyiq",
+    "ex": []
+   }
+  ]
+ },
+ "would": {
+  "ipa": "",
+  "pos": "modal verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "edi; mumkin edi",
+    "ex": []
+   }
+  ]
+ },
+ "wound": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yara; yaralamoq",
+    "ex": []
+   }
+  ]
+ },
+ "wow": {
+  "ipa": "",
+  "pos": "exclamation",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "vah",
+    "ex": []
+   }
+  ]
+ },
+ "wrap": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘ramoq",
+    "ex": []
+   }
+  ]
+ },
+ "wrist": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "bilak",
+    "ex": []
+   }
+  ]
+ },
+ "write": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yozmoq",
+    "ex": []
+   }
+  ]
+ },
+ "writer": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yozuvchi",
+    "ex": []
+   }
+  ]
+ },
+ "writing": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yozish; yozuv",
+    "ex": []
+   }
+  ]
+ },
+ "written": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yozma",
+    "ex": []
+   }
+  ]
+ },
+ "wrong-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noto‘g‘ri",
+    "ex": []
+   }
+  ]
+ },
+ "wrong-adverb": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "noto‘g‘ri (ravish)",
+    "ex": []
+   }
+  ]
+ },
+ "wrong-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "nohaqlik; yomonlik",
+    "ex": []
+   }
+  ]
+ }
+}

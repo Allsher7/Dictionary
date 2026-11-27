@@ -1,0 +1,218 @@
+{
+ "yard": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hovli",
+    "ex": []
+   }
+  ]
+ },
+ "yeah": {
+  "ipa": "",
+  "pos": "exclamation",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ha",
+    "ex": []
+   }
+  ]
+ },
+ "year": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yil",
+    "ex": []
+   }
+  ]
+ },
+ "yell": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "baqirmoq",
+    "ex": []
+   }
+  ]
+ },
+ "yellow": {
+  "ipa": "",
+  "pos": "adjective, noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sariq",
+    "ex": []
+   }
+  ]
+ },
+ "yes": {
+  "ipa": "",
+  "pos": "exclamation",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ha",
+    "ex": []
+   }
+  ]
+ },
+ "yesterday": {
+  "ipa": "",
+  "pos": "adverb, noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kecha",
+    "ex": []
+   }
+  ]
+ },
+ "yet-adverb": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hali; hanuz",
+    "ex": []
+   }
+  ]
+ },
+ "yet-conjunction": {
+  "ipa": "",
+  "pos": "conjunction",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ammo; shunga qaramay",
+    "ex": []
+   }
+  ]
+ },
+ "yield": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "hosil; foyda; hosil bermoq; taslim bo‘lmoq",
+    "ex": []
+   }
+  ]
+ },
+ "you": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sen; siz",
+    "ex": []
+   }
+  ]
+ },
+ "young-adjective": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yosh",
+    "ex": []
+   }
+  ]
+ },
+ "young-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yoshlar",
+    "ex": []
+   }
+  ]
+ },
+ "youngster": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yosh bola; o‘smir",
+    "ex": []
+   }
+  ]
+ },
+ "your": {
+  "ipa": "",
+  "pos": "determiner",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sening; sizning",
+    "ex": []
+   }
+  ]
+ },
+ "yours": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "seniki; sizniki",
+    "ex": []
+   }
+  ]
+ },
+ "yourself": {
+  "ipa": "",
+  "pos": "pronoun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "o‘zing; o‘zingiz",
+    "ex": []
+   }
+  ]
+ },
+ "youth": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "yoshlik; yoshlar",
+    "ex": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "qualification": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "malaka; diplom",
+    "ex": []
+   }
+  ]
+ },
+ "qualified": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "malakali",
+    "ex": []
+   }
+  ]
+ },
+ "qualify": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "malaka olmoq; saralashdan o‘tmoq",
+    "ex": []
+   }
+  ]
+ },
+ "quality": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sifat",
+    "ex": []
+   }
+  ]
+ },
+ "quantity": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "miqdor",
+    "ex": []
+   }
+  ]
+ },
+ "quarter": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "chorak",
+    "ex": []
+   }
+  ]
+ },
+ "queen": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "malika",
+    "ex": []
+   }
+  ]
+ },
+ "query": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "so‘rov; savol",
+    "ex": []
+   }
+  ]
+ },
+ "quest": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "izlanish; intilish",
+    "ex": []
+   }
+  ]
+ },
+ "question-noun": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "savol",
+    "ex": []
+   }
+  ]
+ },
+ "question-verb": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "savol bermoq; shubhalanmoq",
+    "ex": []
+   }
+  ]
+ },
+ "questionnaire": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "so‘rovnoma; anketa",
+    "ex": []
+   }
+  ]
+ },
+ "queue": {
+  "ipa": "",
+  "pos": "noun, verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "navbat; navbatda turmoq",
+    "ex": []
+   }
+  ]
+ },
+ "quick": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tez",
+    "ex": []
+   }
+  ]
+ },
+ "quickly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tezda",
+    "ex": []
+   }
+  ]
+ },
+ "quiet": {
+  "ipa": "",
+  "pos": "adjective",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tinch; jim",
+    "ex": []
+   }
+  ]
+ },
+ "quietly": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A2",
+  "senses": [
+   {
+    "en": "",
+    "uz": "sekin; jimgina",
+    "ex": []
+   }
+  ]
+ },
+ "quit": {
+  "ipa": "",
+  "pos": "verb",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "tashlab ketmoq; to‘xtatmoq",
+    "ex": []
+   }
+  ]
+ },
+ "quite": {
+  "ipa": "",
+  "pos": "adverb",
+  "level": "A1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "ancha",
+    "ex": []
+   }
+  ]
+ },
+ "quota": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "C1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "kvota; ulush",
+    "ex": []
+   }
+  ]
+ },
+ "quotation": {
+  "ipa": "",
+  "pos": "noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "iqtibos",
+    "ex": []
+   }
+  ]
+ },
+ "quote": {
+  "ipa": "",
+  "pos": "verb, noun",
+  "level": "B1",
+  "senses": [
+   {
+    "en": "",
+    "uz": "iqtibos keltirmoq; iqtibos",
+    "ex": []
+   }
+  ]
+ }
+}
